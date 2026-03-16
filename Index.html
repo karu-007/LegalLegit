@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal Light</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Merriweather', serif;
+      background-color: #fefae0;
+      color: #283618;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #283618;
+      padding: 0.75rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .navbar .logo img {
+      height: 40px;
+    }
+
+    .navbar .logo span {
+      color: #fefae0;
+      font-size: 1.25rem;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #fefae0;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #dda15e;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 1.5rem;
+      color: #fefae0;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 4rem 1.5rem;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .section-title h2 {
+      font-size: 2.25rem;
+      color: #606c38;
+    }
+
+    .section-title p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    .hero {
+      background-image: url('https://cdn.prod.website-files.com/6446569e5406b315b7c26afb/6446569e5406b30bdec26b71_gold-angel-figurine-on-white-surface-p-500.webp');
+      background-size: cover;
+      background-position: center;
+      color: #fefae0;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: rgba(40, 54, 24, 0.85);
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    .hero h1 {
+      font-size: 2.75rem;
+      margin-bottom: 1rem;
+      color: #dda15e;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    .hero .subtext {
+      font-size: 1rem;
+      font-style: italic;
+    }
+
+    .hero-highlights ul {
+      list-style: none;
+      margin: 1.5rem 0;
+      text-align: left;
+      padding-left: 1rem;
+    }
+
+    .hero-highlights li {
+      margin-bottom: 0.75rem;
+      font-size: 1rem;
+    }
+
+    .hero-highlights li i {
+      color: #bc6c25;
+      margin-right: 10px;
+    }
+
+    .disclaimer {
+      font-size: 0.9rem;
+      margin-top: 1rem;
+      color: #dda15e;
+      text-align: left;
+    }
+
+    .section-image {
+      display: flex;
+      justify-content: center;
+      padding: 2rem 1rem;
+      background: #fefae0;
+    }
+
+    .section-image img {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .rights-section, .lawyers-section, .basics-section, .glossary-section, .faq-section {
+      background-color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="https://dynamic.design.com/preview/logodraft/9135a87d-8f35-4fd4-9c48-be6dd6e3a2a5/image/large.png" alt="Legal Light Logo">
+        <span>Legal Light</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#rights">Know Your Rights</a></li>
+        <li><a href="#lawyers">Types of Lawyers</a></li>
+        <li><a href="#basics">Legal Basics</a></li>
+        <li><a href="#glossary">Glossary</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Welcome to Legal Light</h1>
+      <p>Your trusted guide to understanding legal rights, roles, and responsibilities.</p>
+      <p class="subtext">We break down complex legal topics into plain English so you can make informed decisions.</p>
+      <div class="hero-highlights">
+        <ul>
+          <li><i class="fas fa-balance-scale"></i> Know Your Rights – Learn your rights during arrests, at work, or with landlords.</li>
+          <li><i class="fas fa-gavel"></i> Types of Lawyers – Understand which lawyer to contact for specific legal issues.</li>
+          <li><i class="fas fa-file-contract"></i> Legal Basics – Learn how contracts work, what a lawsuit involves, and more.</li>
+          <li><i class="fas fa-book"></i> Legal Glossary – A dictionary of legal terms, explained simply.</li>
+          <li><i class="fas fa-question-circle"></i> FAQs – Common questions people ask about the law — answered.</li>
+        </ul>
+        <p class="disclaimer"><strong>Important Note:</strong> The content on this website is informational only. It is not legal advice. Please consult a licensed attorney for personalized legal support.</p>
+      </div>
+    </div>
+  </section>
+
+    <!-- Know Your Rights Section -->
+  <section class="rights-section" id="rights">
+    <div class="section-title">
+      <h2><i class="fas fa-shield-alt"></i> Know Your Rights</h2>
+      <p>Learn your legal protections in common real-life situations</p>
+    </div>
+    <div class="rights-grid">
+      <div class="rights-card">
+        <h3><i class="fas fa-user-shield"></i> When Interacting with Police</h3>
+        <ul>
+          <li>You have the right to remain silent. Say: <em>“I am exercising my right to remain silent.”</em></li>
+          <li>You do not have to consent to searches. Say: <em>“I do not consent to a search.”</em></li>
+          <li>Ask for a lawyer if arrested.</li>
+          <li>If being detained, ask: <em>“Am I free to go?”</em></li>
+        </ul>
+      </div>
+      <div class="rights-card">
+        <h3><i class="fas fa-school"></i> At School (Students)</h3>
+        <ul>
+          <li>Freedom of speech is allowed unless it disrupts learning.</li>
+          <li>You can form clubs and express views, within school rules.</li>
+          <li>Searches require <em>reasonable suspicion</em>.</li>
+        </ul>
+      </div>
+      <div class="rights-card">
+        <h3><i class="fas fa-home"></i> As a Tenant</h3>
+        <ul>
+          <li>You have the right to a safe, clean living space.</li>
+          <li>Landlords must give notice before entering (usually 24 hrs).</li>
+          <li>Eviction requires legal notice and a court process.</li>
+          <li>Security deposits must be returned within legal time (30 days).</li>
+        </ul>
+      </div>
+      <div class="rights-card">
+        <h3><i class="fas fa-briefcase"></i> In the Workplace</h3>
+        <ul>
+          <li>Discrimination based on race, gender, age, etc., is illegal.</li>
+          <li>You're entitled to:
+            <ul>
+              <li>A safe work environment (OSHA)</li>
+              <li>Fair wages + overtime (FLSA)</li>
+              <li>Disability accommodations (ADA)</li>
+              <li>Whistleblower protection</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Lawyers Section -->
+  <section class="lawyers-section" id="lawyers">
+    <div class="section-title">
+      <h2><i class="fas fa-user-tie"></i> Types of Lawyers</h2>
+      <p>Understand which legal professional fits your situation</p>
+    </div>
+    <div class="lawyer-grid">
+      <div class="lawyer-card">
+        <i class="fas fa-balance-scale"></i>
+        <h3>Criminal Defense Lawyer</h3>
+        <p>Defends individuals accused of crimes and ensures fair legal proceedings.</p>
+      </div>
+      <div class="lawyer-card">
+        <i class="fas fa-home"></i>
+        <h3>Real Estate Lawyer</h3>
+        <p>Handles property transactions, zoning disputes, and landlord-tenant issues.</p>
+      </div>
+      <div class="lawyer-card">
+        <i class="fas fa-briefcase"></i>
+        <h3>Employment Lawyer</h3>
+        <p>Protects worker rights and advises on discrimination, wages, and workplace laws.</p>
+      </div>
+      <div class="lawyer-card">
+        <i class="fas fa-heart"></i>
+        <h3>Family Lawyer</h3>
+        <p>Handles divorce, custody, adoption, and family-related legal matters.</p>
+      </div>
+      <div class="lawyer-card">
+        <i class="fas fa-landmark"></i>
+        <h3>Constitutional Lawyer</h3>
+        <p>Focuses on civil rights, freedom of speech, and challenging government laws.</p>
+      </div>
+      <div class="lawyer-card">
+        <i class="fas fa-building"></i>
+        <h3>Corporate Lawyer</h3>
+        <p>Advises businesses on contracts, mergers, compliance, and governance.</p>
+      </div>
+      <div class="lawyer-card">
+        <i class="fas fa-dna"></i>
+        <h3>Intellectual Property Lawyer</h3>
+        <p>Protects creations like inventions, art, logos, and brand trademarks.</p>
+      </div>
+      <div class="lawyer-card">
+        <i class="fas fa-notes-medical"></i>
+        <h3>Medical Malpractice Lawyer</h3>
+        <p>Represents patients harmed by negligent doctors, hospitals, or staff.</p>
+      </div>
+      <div class="lawyer-card">
+        <i class="fas fa-globe"></i>
+        <h3>Immigration Lawyer</h3>
+        <p>Helps individuals navigate visas, green cards, citizenship, and deportation defense.</p>
+      </div>
+      <div class="lawyer-card">
+        <i class="fas fa-gavel"></i>
+        <h3>Litigation Lawyer</h3>
+        <p>Specializes in lawsuits, trials, and resolving disputes in court.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-image">
+    <img src="https://plus.unsplash.com/premium_photo-1661497281000-b5ecb39a2114?w=1000&auto=format&fit=crop&q=60" alt="Legal Protection">
+  </div>
+
+    <!-- Legal Basics Section -->
+  <section class="basics-section" id="basics">
+    <div class="section-title">
+      <h2><i class="fas fa-book-open"></i> Legal Basics</h2>
+      <p>Foundational knowledge to help you understand everyday legal processes</p>
+    </div>
+    <div class="basics-grid">
+      <div class="basics-card">
+        <i class="fas fa-scale-balanced"></i>
+        <h3>Understanding the Legal System</h3>
+        <ul>
+          <li><strong>Criminal Law:</strong> Government vs. individual (e.g., theft, assault)</li>
+          <li><strong>Civil Law:</strong> Person vs. person (e.g., breach of contract)</li>
+          <li><strong>Administrative Law:</strong> Government agencies (e.g., IRS, DMV)</li>
+        </ul>
+      </div>
+      <div class="basics-card">
+        <i class="fas fa-file-signature"></i>
+        <h3>Key Legal Documents</h3>
+        <ul>
+          <li><strong>Contract:</strong> Agreement between parties (e.g., lease)</li>
+          <li><strong>Will:</strong> Instructions for property after death</li>
+          <li><strong>Power of Attorney:</strong> Someone makes decisions for you</li>
+          <li><strong>Restraining Order:</strong> Legal protection from harm</li>
+        </ul>
+      </div>
+      <div class="basics-card">
+        <i class="fas fa-file-contract"></i>
+        <h3>How to Read a Contract</h3>
+        <ul>
+          <li>Check duration and expiration terms</li>
+          <li>Understand penalties for breaking terms</li>
+          <li>Review payment amounts and due dates</li>
+          <li>Note jurisdiction (which state’s laws apply)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-image">
+    <img src="https://images.unsplash.com/photo-1473186505569-9c61870c11f9?w=1000&auto=format&fit=crop&q=60" alt="Types of Lawyers">
+  </div>
+
+  <!-- Glossary Section -->
+  <section class="glossary-section" id="glossary">
+    <div class="section-title">
+      <h2><i class="fas fa-book"></i> Legal Glossary (A–Z)</h2>
+      <p>Simple definitions of complex legal terms</p>
+    </div>
+    <div class="glossary-grid">
+      <div class="glossary-item"><strong>Affidavit:</strong> A sworn written statement used as evidence in court.</div>
+      <div class="glossary-item"><strong>Alimony:</strong> Money paid to an ex-spouse after divorce.</div>
+      <div class="glossary-item"><strong>Arbitration:</strong> Private dispute resolution without court.</div>
+      <div class="glossary-item"><strong>Arraignment:</strong> The first step in a criminal trial where charges are read.</div>
+      <div class="glossary-item"><strong>Civil Case:</strong> A legal case involving private disputes, not crimes.</div>
+      <div class="glossary-item"><strong>Contempt of Court:</strong> Disobeying a court order or showing disrespect.</div>
+      <div class="glossary-item"><strong>Defendant:</strong> The person being sued or charged with a crime.</div>
+      <div class="glossary-item"><strong>Deposition:</strong> Sworn out-of-court testimony used in a case.</div>
+      <div class="glossary-item"><strong>Discovery:</strong> Exchange of case-related info between parties.</div>
+      <div class="glossary-item"><strong>Felony:</strong> A serious crime (e.g., murder, burglary) punished by over 1 year in prison.</div>
+      <div class="glossary-item"><strong>Lien:</strong> A legal claim on property due to unpaid debts.</div>
+      <div class="glossary-item"><strong>Misdemeanor:</strong> A less serious crime (e.g., petty theft), punished by up to 1 year in jail.</div>
+      <div class="glossary-item"><strong>Parole:</strong> Early release from prison under conditions.</div>
+      <div class="glossary-item"><strong>Probate:</strong> Court process for managing a deceased person’s estate.</div>
+      <div class="glossary-item"><strong>Statute of Limitations:</strong> Deadline for filing a lawsuit.</div>
+      <div class="glossary-item"><strong>Subpoena:</strong> A legal document requiring testimony or evidence.</div>
+    </div>
+  </section>
+
+  <div class="section-image">
+    <img src="https://plus.unsplash.com/premium_photo-1695449439526-9cebdbfa1a2c?w=1000&auto=format&fit=crop&q=60" alt="Law Concept">
+  </div>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faq">
+    <div class="section-title">
+      <h2><i class="fas fa-question-circle"></i> Frequently Asked Questions</h2>
+      <p>Answers to the most common legal concerns</p>
+    </div>
+    <div class="faq-container">
+      <div class="faq-item">
+        <button class="faq-question">Do I need a lawyer to get divorced?</button>
+        <div class="faq-answer">
+          <p>Not always, but it's highly recommended if you have children, property, or disagreements over finances.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What happens if I ignore a court summons?</button>
+        <div class="faq-answer">
+          <p>You could lose the case by default, face fines, or even have a warrant issued against you.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Can I be fired without notice?</button>
+        <div class="faq-answer">
+          <p>In “at-will” states, yes — unless you have a contract or it's due to discrimination or whistleblowing.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What are my rights if I'm stopped for shoplifting?</button>
+        <div class="faq-answer">
+          <p>You have the right to remain silent, ask for a lawyer, and avoid signing anything without legal advice.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Can my landlord evict me without going to court?</button>
+        <div class="faq-answer">
+          <p>No. Proper written notice and a court judgment are typically required before eviction.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Is it illegal to record phone calls?</button>
+        <div class="faq-answer">
+          <p>It depends on your state. In one-party consent states, you can record if you're part of the call. In two-party states, everyone must agree.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What’s a plea deal?</button>
+        <div class="faq-answer">
+          <p>An agreement to plead guilty to a lesser charge, often resulting in fewer penalties or shorter sentencing.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Can I represent myself in court?</button>
+        <div class="faq-answer">
+          <p>Yes, but it's risky — especially in criminal cases, immigration hearings, or complex lawsuits.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">How can I find free legal help?</button>
+        <div class="faq-answer">
+          <p>Try Legal Aid Services, law school clinics, bar associations, or community legal centers in your area.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Image before FAQ -->
+  <div class="section-image">
+    <img src="https://unsplash.com/photos/person-standing-near-the-stairs-MYbhN8KaaEc" alt="Justice Steps">
+  </div>
+
+  <!-- Final Section Image -->
+  <div class="section-image">
+    <img src="https://unsplash.com/photos/judge-gavel-and-scales-of-justice-mockup-on-wooden-desk-over-blurred-lawyer-office-background-3d-rendering-3d-illustration-kPh74AnZ7qU" alt="Gavel and Scales of Justice">
+  </div>
+
+  <!-- Chatbase Chatbot Integration -->
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="VXaGcRwn21holk337fn5E";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>
+    
+
+  </script>
+</body>
+</html>
+
